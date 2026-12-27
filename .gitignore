@@ -1,0 +1,44 @@
+# Gradle & Android build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+captures/
+.cxx/
+.externalNativeBuild/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Node / Web Runtime
+web-runtime/node_modules/
+web-runtime/dist/
+
+# Generated assets synced by :app:syncWebRuntimeAssets during Gradle build
+app/src/main/assets/web-runtime/
+
+# Intermediate debug/scratch screenshots (curated docs screenshots remain tracked)
+docs/debug-*.png
+docs/samsung-now.png
+docs/e2e-xorg-log.png
+docs/e2e-gui-term-check.png
+docs/e2e-alpine-*.png
+docs/e2e-desktop-*.png
+docs/e2e-mode-*.png
+docs/e2e-seq-distros.png
+docs/e2e-toolkit-avd.png
+docs/mode-a-avd-proof.png
+docs/retro-*.png
+docs/design-desktop-mockup.jpg
+docs/design-retro-mockup.jpg
+docs/design-terminal-mockup.jpg
